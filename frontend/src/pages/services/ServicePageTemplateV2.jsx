@@ -233,6 +233,28 @@ function PageHero({ config }) {
               {hero.intro}
             </p>
 
+            {/* Optional award callout (e.g. Readers' Choice on the Dentures page) */}
+            {hero.award && (
+              <a
+                href={hero.award.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid={`${tid}-award`}
+                className="group mt-7 flex items-center gap-4 max-w-xl"
+              >
+                <span className="shrink-0 w-[72px] h-[72px] md:w-24 md:h-24 rounded-full bg-white shadow-[0_12px_30px_-10px_rgba(2,8,23,0.6)] flex items-center justify-center overflow-hidden">
+                  <img
+                    src={`${process.env.PUBLIC_URL}${hero.award.seal}`}
+                    alt={hero.award.sealAlt}
+                    className="w-[82%] h-[82%] object-contain"
+                  />
+                </span>
+                <span className="text-[15px] md:text-[16.5px] leading-snug font-medium text-white group-hover:underline underline-offset-4">
+                  {hero.award.text}
+                </span>
+              </a>
+            )}
+
             <div className="mt-9 flex flex-wrap items-center justify-center sm:justify-start gap-3">
               <a
                 data-testid={`${tid}-book-btn`}
@@ -416,7 +438,7 @@ function BenefitsSection({ config }) {
         <div className="relative order-2 lg:order-1 min-h-[420px] md:min-h-[560px]">
           <div className="absolute top-0 left-0 w-[70%] aspect-[4/5] rounded-[28px] overflow-hidden shadow-[0_25px_60px_-20px_rgba(10,25,47,0.35)] ring-8 ring-white">
             <img
-              src={`${ROOT}/images/stock/clinic-lounge.jpg`}
+              src={`${ROOT}/images/stock/clinic-lounge.jpg?v=2`}
               alt="A bright, welcoming dental treatment room"
               loading="lazy"
               className="w-full h-full object-cover"
@@ -424,7 +446,7 @@ function BenefitsSection({ config }) {
           </div>
           <div className="absolute bottom-0 right-0 w-[58%] aspect-[4/5] rounded-[24px] overflow-hidden shadow-[0_25px_60px_-20px_rgba(10,25,47,0.35)] ring-8 ring-white">
             <img
-              src={`${ROOT}/images/stock/clinic-modern.jpg`}
+              src={`${ROOT}/images/stock/clinic-modern.jpg?v=2`}
               alt="A bright, modern dental operatory"
               loading="lazy"
               className="w-full h-full object-cover"
@@ -649,7 +671,7 @@ function FAQSection({ config }) {
           <div className="relative lg:sticky lg:top-28 max-w-md mx-auto lg:mx-0 w-full">
             <div className="rounded-[32px] overflow-hidden shadow-[0_35px_80px_-25px_rgba(10,25,47,0.35)] -rotate-1">
               <img
-                src={`${process.env.PUBLIC_URL}/images/stock/faq-smile.jpg`}
+                src={`${process.env.PUBLIC_URL}/images/stock/faq-smile.jpg?v=2`}
                 alt="A patient smiling after her dental visit"
                 loading="lazy"
                 className="w-full aspect-[3/4] object-cover"

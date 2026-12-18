@@ -235,7 +235,7 @@ function Hero() {
             <div className="relative rounded-[28px] overflow-hidden ring-8 ring-white/15 shadow-[0_35px_80px_-20px_rgba(0,0,0,0.5)] rotate-1 aspect-[4/5] max-h-[540px]">
               {/* Premium stock placeholder — replace with clinic photography (see public/images/stock/PLACEHOLDERS.md) */}
               <img
-                src={`${process.env.PUBLIC_URL}/images/stock/clinic-modern.jpg`}
+                src={`${process.env.PUBLIC_URL}/images/stock/clinic-modern.jpg?v=2`}
                 alt="Inside Hawthorne Village Dental Care, home of our Milton dental team"
                 className="w-full h-full object-cover"
                 loading="eager"

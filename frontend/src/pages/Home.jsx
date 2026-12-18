@@ -1,6 +1,7 @@
 import Header from "@/components/site/Header";
 import HeroAwesome from "@/components/site/HeroAwesome";
 import CallBar from "@/components/site/CallBar";
+import ReadersChoice2026 from "@/components/site/ReadersChoice2026";
 import IntroNearYou from "@/components/site/IntroNearYou";
 import CDCPBand from "@/components/site/CDCPBand";
 import ServicesChecklist from "@/components/site/ServicesChecklist";
@@ -31,6 +32,7 @@ export default function Home() {
       <main>
         <HeroAwesome />
         <CallBar />
+        <ReadersChoice2026 />
         <IntroNearYou />
         <CDCPBand />
         <ServicesChecklist />

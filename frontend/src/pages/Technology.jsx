@@ -194,7 +194,7 @@ function Hero() {
             <div className="relative rounded-[28px] overflow-hidden ring-8 ring-white/15 shadow-[0_35px_80px_-20px_rgba(0,0,0,0.5)] rotate-1 aspect-[4/5] max-h-[540px]">
               {/* Premium stock placeholder in a swappable single <img> slot */}
               <img
-                src={`${process.env.PUBLIC_URL}/images/stock/technology-cbct.jpg`}
+                src={`${process.env.PUBLIC_URL}/images/stock/technology-cbct.jpg?v=2`}
                 alt="A 3D dental scan reviewed on a tablet at Hawthorne Village Dental Care"
                 className="w-full h-full object-cover"
                 loading="eager"

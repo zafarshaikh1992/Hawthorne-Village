@@ -222,9 +222,9 @@ const config = {
       },
       {
         icon: "Clock",
-        name: "Evenings and Saturdays",
+        name: "Evenings and select Saturdays",
         benefit:
-          "Open until 7 PM weekdays and 2 PM Saturdays, so appointments fit around work and school.",
+          "Open until 7 PM weekdays and 2 PM on the 2nd and 4th Saturday, so appointments fit around work and school.",
       },
     ],
   },

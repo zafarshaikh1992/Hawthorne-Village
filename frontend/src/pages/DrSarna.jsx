@@ -36,7 +36,7 @@ const PAGE_URL = "https://hawthornevillagedental.ca/dr-sarna/";
 // Retouched portrait (tighter crop, corrected colour); clinic photo is a premium
 // stock placeholder — see public/images/stock/PLACEHOLDERS.md.
 const PORTRAIT = `${process.env.PUBLIC_URL}/images/dr-sarna-portrait.jpg`;
-const CLINIC_PHOTO = `${process.env.PUBLIC_URL}/images/stock/technology-cbct.jpg`;
+const CLINIC_PHOTO = `${process.env.PUBLIC_URL}/images/stock/technology-cbct.jpg?v=2`;
 
 const fellowships = [
   { abbr: "FICOI", name: "Fellowship, International Congress of Oral Implantology" },

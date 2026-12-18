@@ -1,3 +1,5 @@
+import { readersChoice2026 } from "@/lib/site-data";
+
 // Content config for /services/dentures-in-milton.
 const config = {
   slug: "dentures",
@@ -24,6 +26,12 @@ const config = {
     intro:
       "Dentures remain the most common and most affordable way to replace missing teeth. Dr. Sarna provides complete full and partial denture services, new custom-fitted dentures with high function and beautiful aesthetics, repairs when you need them, and implant stabilization for dentures that won't stay put.",
     bookLabel: "Book a Consultation",
+    award: {
+      text: "Voted Milton's 2026 Readers' Choice Platinum winner for Best Denture Clinic.",
+      href: readersChoice2026.awards.find((a) => a.tier === "Platinum").href,
+      seal: readersChoice2026.seal,
+      sealAlt: readersChoice2026.sealAlt,
+    },
     image: {
       src: "https://images.unsplash.com/photo-1562330743-fbc6ef07ca78?w=1200&q=80&auto=format&fit=crop",
       alt: "Custom-fitted denture fabrication at Hawthorne Village Dental Care in Milton",
@@ -222,9 +230,9 @@ const config = {
       },
       {
         icon: "Clock",
-        name: "Evenings and Saturdays",
+        name: "Evenings and select Saturdays",
         benefit:
-          "Open until 7 PM weekdays and 2 PM Saturdays, so fittings and adjustments fit your schedule.",
+          "Open until 7 PM weekdays and 2 PM on the 2nd and 4th Saturday, so fittings and adjustments fit your schedule.",
       },
     ],
   },

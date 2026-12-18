@@ -224,7 +224,7 @@ const config = {
         icon: "Clock",
         name: "Hours that fit family life",
         benefit:
-          "Open until 7 PM on weeknights and Saturdays until 2 PM, so adjustment visits never mean missing work or school.",
+          "Open until 7 PM on weeknights and the 2nd and 4th Saturday until 2 PM, so adjustment visits never mean missing work or school.",
       },
     ],
   },

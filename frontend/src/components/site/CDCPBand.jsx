@@ -71,7 +71,7 @@ export default function CDCPBand() {
             <div className="relative max-w-md mx-auto w-full lg:pr-2">
               <div className="rounded-[28px] overflow-hidden ring-8 ring-white/20 shadow-[0_30px_70px_-20px_rgba(0,0,0,0.5)] rotate-1">
                 <img
-                  src={`${process.env.PUBLIC_URL}/images/stock/cdcp-family.jpg`}
+                  src={`${process.env.PUBLIC_URL}/images/stock/cdcp-family.jpg?v=2`}
                   alt="A happy family who visit the dentist together"
                   loading="lazy"
                   className="w-full aspect-[4/3] object-cover"

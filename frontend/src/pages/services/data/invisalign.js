@@ -181,7 +181,7 @@ const config = {
       },
       {
         title: "Invisalign for teens and adults",
-        desc: "Clear aligners work for both, and our evening and Saturday hours make check-in visits easy around school and work.",
+        desc: "Clear aligners work for both, and our evening and select Saturday hours make check-in visits easy around school and work.",
       },
       {
         title: "Traditional braces alternative",
@@ -222,9 +222,9 @@ const config = {
       },
       {
         icon: "Clock",
-        name: "Evenings, Saturdays, direct billing",
+        name: "Evenings, select Saturdays, direct billing",
         benefit:
-          "Open until 7 PM weeknights and 2 PM Saturdays, and we bill your insurance directly, progress checks fit around your life.",
+          "Open until 7 PM weeknights and 2 PM on the 2nd and 4th Saturday, and we bill your insurance directly, progress checks fit around your life.",
       },
     ],
   },

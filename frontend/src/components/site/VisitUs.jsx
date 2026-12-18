@@ -24,9 +24,12 @@ const openWindows = {
   Wednesday: [10, 19],
   Thursday: [10, 19],
   Friday: [9, 18],
-  Saturday: [9, 14],
+  Saturday: [9, 14], // only the 2nd and 4th Saturday of the month, see isOpenSaturday
   Sunday: null,
 };
+
+// The clinic opens on the 2nd and 4th Saturday of each month only.
+const isOpenSaturday = (dayOfMonth) => [2, 4].includes(Math.ceil(dayOfMonth / 7));
 
 export default function VisitUs() {
   const ref = useReveal();
@@ -40,7 +43,11 @@ export default function VisitUs() {
   });
   const [today, hourStr] = clinicNow.split(", ");
   const hour = parseInt(hourStr, 10);
-  const win = openWindows[today];
+  const dayOfMonth = parseInt(
+    new Date().toLocaleString("en-CA", { timeZone: "America/Toronto", day: "numeric" }),
+    10
+  );
+  const win = today === "Saturday" && !isOpenSaturday(dayOfMonth) ? null : openWindows[today];
   const isOpen = !!win && hour >= win[0] && hour < win[1];
 
   return (
@@ -108,14 +115,14 @@ export default function VisitUs() {
                     <Clock className="w-[18px] h-[18px]" strokeWidth={1.75} />
                   </span>
                   <div className="pt-2 flex-1">
-                    <ul className="space-y-1.5 max-w-[340px]">
+                    <ul className="space-y-2.5 max-w-[420px]">
                       {clinic.hours.map((h) => (
-                        <li
-                          key={h.day}
-                          className={`flex items-center justify-between gap-4 ${h.day === today ? "text-white font-medium" : "text-white/75"}`}
-                        >
-                          <span>{h.day}</span>
-                          <span className={h.time === "Closed" ? "text-white/50" : ""}>{h.time}</span>
+                        <li key={h.label} className="flex items-center justify-between gap-4">
+                          <span className={h.days.includes(today) ? "text-white font-medium" : "text-white/75"}>
+                            <span className="whitespace-nowrap">{h.label}</span>
+                            {h.note && <span className="block text-[14px] sm:inline sm:ml-1">{h.note}</span>}
+                          </span>
+                          <span className="shrink-0 text-white font-semibold whitespace-nowrap">{h.time}</span>
                         </li>
                       ))}
                     </ul>

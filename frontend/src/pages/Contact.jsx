@@ -260,16 +260,14 @@ function ContactMain() {
               </span>
               <div className="flex-1">
                 <div className="text-[11.5px] uppercase tracking-[0.14em] text-[#0A192F]/70 font-semibold mb-2">Office hours</div>
-                <ul className="space-y-1.5 text-[14px] font-medium">
-                  {[
-                    ["Mon – Thu", "10 AM – 7 PM"],
-                    ["Friday", "9 AM – 6 PM"],
-                    ["Saturday", "9 AM – 2 PM"],
-                    ["Sunday", "Closed"],
-                  ].map(([d, t]) => (
-                    <li key={d} className="flex justify-between gap-4">
-                      <span>{d}</span>
-                      <span className={t === "Closed" ? "text-[#0A192F]/60" : "text-[#0A192F]/80"}>{t}</span>
+                <ul className="space-y-2 text-[14px]">
+                  {clinic.hours.map((h) => (
+                    <li key={h.label} className="flex items-center justify-between gap-4">
+                      <span className="text-[#0A192F]/70">
+                        <span className="whitespace-nowrap">{h.label}</span>
+                        {h.note && <span className="block text-[12.5px] sm:inline sm:ml-1">{h.note}</span>}
+                      </span>
+                      <span className="shrink-0 font-semibold text-[#0A192F] whitespace-nowrap">{h.time}</span>
                     </li>
                   ))}
                 </ul>

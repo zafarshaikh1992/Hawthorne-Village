@@ -4,13 +4,13 @@ import { useReveal } from "@/hooks/useReveal";
 
 const rows = [
   {
-    img: "/images/stock/hero-patient.jpg",
+    img: "/images/stock/hero-patient.jpg?v=2",
     alt: "A smiling patient in a bright, modern dental clinic",
     title: "Looking for a dentist in Milton?",
-    body: "You've found a team that takes the time to know you. We look after the whole family, stay open until 7 PM on weeknights, see patients on Saturdays, and keep slots free every day for dental emergencies.",
+    body: "You've found a team that takes the time to know you. We look after the whole family, stay open until 7 PM on weeknights, see patients on the 2nd and 4th Saturday of every month, and keep slots free every day for dental emergencies.",
   },
   {
-    img: "/images/stock/clinic-modern.jpg",
+    img: "/images/stock/clinic-modern.jpg?v=2",
     alt: "A bright, modern dental operatory",
     title: "Comprehensive dental services for the whole family",
     body: "We welcome new patients of every age, from a toddler's very first check-up to implants, Invisalign and full smile makeovers. Everything happens under one roof, so you're not driving across town for referrals.",

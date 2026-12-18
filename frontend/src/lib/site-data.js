@@ -16,14 +16,13 @@ export const clinic = {
     postal: "L9T 7J3",
     country: "CA",
   },
+  // Grouped opening hours, shown in the Visit Us section, footer and Contact page.
+  // `days` drives the "today" highlight in the Visit Us section.
   hours: [
-    { day: "Monday", time: "10:00 AM – 7:00 PM" },
-    { day: "Tuesday", time: "10:00 AM – 7:00 PM" },
-    { day: "Wednesday", time: "10:00 AM – 7:00 PM" },
-    { day: "Thursday", time: "10:00 AM – 7:00 PM" },
-    { day: "Friday", time: "9:00 AM – 6:00 PM" },
-    { day: "Saturday", time: "9:00 AM – 2:00 PM" },
-    { day: "Sunday", time: "Closed" },
+    { label: "Monday – Thursday", days: ["Monday", "Tuesday", "Wednesday", "Thursday"], time: "10 AM – 7 PM" },
+    { label: "Friday", days: ["Friday"], time: "9 AM – 6 PM" },
+    { label: "Saturday", note: "(2nd & 4th of each month)", days: ["Saturday"], time: "9 AM – 2 PM" },
+    { label: "Sunday", days: ["Sunday"], time: "Closed" },
   ],
   neighbourhoods: [
     "Hawthorne Village", "Beaty", "Clarke", "Ford", "Coates",
@@ -32,6 +31,29 @@ export const clinic = {
   ],
   googleRating: 4.7,
   reviewCount: 435,
+};
+
+// Readers' Choice Awards 2026 (Milton). Used by the homepage section, the hero
+// award row, the Dentures page and the JSON-LD. The seal is the official,
+// unaltered artwork.
+export const readersChoice2026 = {
+  sectionId: "readers-choice-2026",
+  seal: "/images/certifications/readers-choice-2026-400.webp",
+  seal2x: "/images/certifications/readers-choice-2026-800.webp",
+  sealAlt: "Readers' Choice Awards 2026 – Best of official winner seal",
+  awards: [
+    {
+      tier: "Platinum",
+      title: "Best Denture Clinic",
+      href: "https://best-businesses.thereaderschoice.ca/o/milton/readers-choice-2026-winners/health-beauty-and-wellness/best-denture-clinic",
+    },
+    {
+      tier: "Gold",
+      title: "Best Dental Experience",
+      href: "https://best-businesses.thereaderschoice.ca/o/milton/readers-choice-2026-winners/health-beauty-and-wellness/best-dental-experience",
+    },
+  ],
+  pastYears: ["2019", "2020", "2021", "2022"],
 };
 
 export const trustBadges = [
@@ -51,8 +73,8 @@ export const whyChoose = [
     image: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=1200&q=80&auto=format&fit=crop",
   },
   {
-    title: "Evenings & Saturdays",
-    desc: "Open until 7 PM weekdays and 2 PM Saturdays, so busy families never skip work or school.",
+    title: "Evenings & Select Saturdays",
+    desc: "Open until 7 PM weekdays and 2 PM on the 2nd and 4th Saturday of each month, so busy families never skip work or school.",
     icon: "Clock",
     variant: "mint",
     stat: "7 PM",
@@ -156,7 +178,7 @@ export const insurers = [
 ];
 
 export const faqs = [
-  { q: "What makes Hawthorne Village Dental Care the best dental clinic in Milton?", a: "Patients point to the same things again and again: same-day emergency care, evening and Saturday hours, direct billing, CDCP acceptance, and a team led by an ICOI Fellow with over 25 years of experience. We're proud to be one of the top-rated dental clinics in Milton, with a 4.7 rating from more than 435 Google reviews." },
+  { q: "What makes Hawthorne Village Dental Care the best dental clinic in Milton?", a: "Patients point to the same things again and again: same-day emergency care, evening and select Saturday hours, direct billing, CDCP acceptance, and a team led by an ICOI Fellow with over 25 years of experience. We're proud to be one of the top-rated dental clinics in Milton, with a 4.7 rating from more than 435 Google reviews." },
   { q: "Are you accepting new patients in Milton?", a: "Yes, we welcome new patients of every age, from one-year-olds visiting for their first check-up to grandparents. Most new-patient appointments are available within a week." },
   { q: "Do you accept walk-in patients or same-day emergencies?", a: "We don't operate as a walk-in dentist for routine visits, but we always hold same-day slots for dental emergencies. Call ahead and our front desk will fit you in as quickly as possible, often within hours." },
   { q: "Are you a direct billing dentist near me?", a: "Yes. Hawthorne Village Dental Care bills almost every major Canadian insurer directly, including Manulife, Sun Life, Canada Life, GreenShield, Desjardins and Blue Cross. You only pay any portion your plan does not cover." },

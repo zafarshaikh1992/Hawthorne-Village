@@ -34,7 +34,7 @@ export default function BookingPromo() {
               </h2>
 
               <p className="mt-4 text-[15.5px] md:text-[16.5px] leading-relaxed text-white/90 max-w-lg">
-                Pick a time that suits you, evenings and Saturdays included, and we confirm the
+                Pick a time that suits you, evenings and select Saturdays included, and we confirm the
                 same day. Prefer to talk it through? Our front desk usually answers within a minute.
               </p>
 
@@ -63,7 +63,7 @@ export default function BookingPromo() {
               {/* Photo peeks in on large screens. Stock placeholder in a swappable single <img> slot */}
               <div className="hidden lg:block mt-10 rounded-[24px] overflow-hidden ring-8 ring-white/20 shadow-[0_25px_60px_-20px_rgba(0,0,0,0.45)] -rotate-1 max-w-sm">
                 <img
-                  src={`${process.env.PUBLIC_URL}/images/stock/booking-phone.jpg`}
+                  src={`${process.env.PUBLIC_URL}/images/stock/booking-phone.jpg?v=2`}
                   alt="Booking a dental appointment on a phone"
                   loading="lazy"
                   className="w-full aspect-[16/9] object-cover"

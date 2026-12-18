@@ -19,7 +19,7 @@ export default function FAQ() {
           <div className="relative lg:sticky lg:top-28 max-w-md mx-auto lg:mx-0 w-full">
             <div className="rounded-[32px] overflow-hidden shadow-[0_35px_80px_-25px_rgba(10,25,47,0.35)] -rotate-1">
               <img
-                src={`${process.env.PUBLIC_URL}/images/stock/faq-smile.jpg`}
+                src={`${process.env.PUBLIC_URL}/images/stock/faq-smile.jpg?v=2`}
                 alt="A patient smiling after her dental visit"
                 loading="lazy"
                 className="w-full aspect-[3/4] object-cover"

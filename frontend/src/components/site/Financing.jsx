@@ -96,7 +96,7 @@ export default function Financing() {
             <div className="hidden lg:block relative">
               <div className="rounded-[24px] overflow-hidden ring-8 ring-white/10 shadow-[0_30px_70px_-20px_rgba(0,0,0,0.55)] rotate-2">
                 <img
-                  src={`${process.env.PUBLIC_URL}/images/stock/financing-smile.jpg`}
+                  src={`${process.env.PUBLIC_URL}/images/stock/financing-smile.jpg?v=2`}
                   alt="A patient laughing with confidence in her smile"
                   loading="lazy"
                   className="w-full aspect-[4/5] object-cover"

@@ -19,13 +19,6 @@ const serviceLinks = services.slice(0, 10).map((s) => ({
   href: `${process.env.PUBLIC_URL}${s.href}`,
 }));
 
-const hours = [
-  { day: "Mon – Thu", time: "10 AM – 7 PM" },
-  { day: "Friday", time: "9 AM – 6 PM" },
-  { day: "Saturday", time: "9 AM – 2 PM" },
-  { day: "Sunday", time: "Closed" },
-];
-
 const socials = [
   { Icon: Facebook, label: "Facebook", href: "https://www.facebook.com/HawthorneVillageDentalCare/" },
   { Icon: Instagram, label: "Instagram", href: "https://www.instagram.com/hawthorne_dental/" },
@@ -159,11 +152,14 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-3">
                 <Clock className="w-[18px] h-[18px] mt-0.5 shrink-0 text-[#8AB4F8]" strokeWidth={1.75} />
-                <ul className="space-y-1.5 w-full max-w-[220px]">
-                  {hours.map((h) => (
-                    <li key={h.day} className="flex justify-between gap-4">
-                      <span>{h.day}</span>
-                      <span className={h.time === "Closed" ? "text-white/50" : "text-white/65"}>{h.time}</span>
+                <ul className="space-y-2 w-full max-w-[260px]">
+                  {clinic.hours.map((h) => (
+                    <li key={h.label} className="flex items-center justify-between gap-3">
+                      <span className="text-white/65">
+                        <span className="whitespace-nowrap">{h.label}</span>
+                        {h.note && <span className="block text-[13px]">{h.note}</span>}
+                      </span>
+                      <span className="shrink-0 text-white font-medium whitespace-nowrap">{h.time}</span>
                     </li>
                   ))}
                 </ul>

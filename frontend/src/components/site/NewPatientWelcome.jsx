@@ -37,7 +37,7 @@ function WelcomeVideo() {
         >
           {/* Stock placeholder poster; the tour video itself is unchanged */}
           <img
-            src={`${process.env.PUBLIC_URL}/images/stock/welcome-tour-poster.jpg`}
+            src={`${process.env.PUBLIC_URL}/images/stock/welcome-tour-poster.jpg?v=2`}
             alt="Take a video tour of Hawthorne Village Dental Care"
             loading="lazy"
             className="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500"
@@ -129,7 +129,7 @@ export default function NewPatientWelcome() {
               </div>
 
               <div className="mt-6 text-[13px] text-[#0A192F]/70 font-medium">
-                Direct billing to most insurers · Evening &amp; Saturday appointments · New patients always welcome
+                Direct billing to most insurers · Evening &amp; select Saturday appointments · New patients always welcome
               </div>
             </div>
 

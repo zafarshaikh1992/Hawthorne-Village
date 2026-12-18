@@ -82,7 +82,7 @@ export default function Hero() {
             <div className="relative rounded-[32px] overflow-hidden shadow-[0_30px_80px_-20px_rgba(10,25,47,0.35)] aspect-[4/5] max-h-[620px]">
               {/* Premium stock placeholder — replace with professional clinic photography (see public/images/stock/PLACEHOLDERS.md) */}
               <img
-                src={`${process.env.PUBLIC_URL}/images/stock/hero-patient.jpg`}
+                src={`${process.env.PUBLIC_URL}/images/stock/hero-patient.jpg?v=2`}
                 alt="A smiling patient in a bright, modern dental clinic"
                 className="w-full h-full object-cover"
                 loading="eager"

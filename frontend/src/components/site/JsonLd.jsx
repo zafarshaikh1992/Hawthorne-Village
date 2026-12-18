@@ -26,7 +26,12 @@ export default function JsonLd() {
       openingHoursSpecification: [
         { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday","Tuesday","Wednesday","Thursday"], opens: "10:00", closes: "19:00" },
         { "@type": "OpeningHoursSpecification", dayOfWeek: "Friday", opens: "09:00", closes: "18:00" },
-        { "@type": "OpeningHoursSpecification", dayOfWeek: "Saturday", opens: "09:00", closes: "14:00" },
+        // Saturday omitted: the clinic opens only on the 2nd and 4th Saturday (9 AM – 2 PM),
+        // which schema.org opening hours cannot express. Keep Google Business Profile accurate instead.
+      ],
+      award: [
+        "Readers' Choice Awards 2026 – Platinum, Best Denture Clinic, Milton",
+        "Readers' Choice Awards 2026 – Gold, Best Dental Experience, Milton",
       ],
       areaServed: clinic.neighbourhoods.map((n) => ({ "@type": "Place", name: n })),
       aggregateRating: {

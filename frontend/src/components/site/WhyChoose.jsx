@@ -4,7 +4,7 @@ import { clinic } from "@/lib/site-data";
 
 const features = [
   "Same-day emergency appointments",
-  "Evening and Saturday hours",
+  "Evening and select Saturday hours",
   "Direct billing to your insurer",
   "CDCP-participating dentist",
   "Sedation options for nervous patients",
@@ -79,7 +79,7 @@ export default function WhyChoose() {
           {/* Big top photo (sits behind the front card). Premium stock placeholder — same shoot as the front card for a consistent look */}
           <div className="absolute top-0 left-0 w-[70%] aspect-[4/5] rounded-[28px] overflow-hidden shadow-[0_25px_60px_-20px_rgba(10,25,47,0.35)] ring-8 ring-white">
             <img
-              src={`${process.env.PUBLIC_URL}/images/stock/clinic-lounge.jpg`}
+              src={`${process.env.PUBLIC_URL}/images/stock/clinic-lounge.jpg?v=2`}
               alt="A bright, welcoming dental treatment room"
               loading="lazy"
               className="w-full h-full object-cover"
@@ -89,7 +89,7 @@ export default function WhyChoose() {
           {/* Bottom-right front photo. Premium stock placeholder — replace with clinic photography (see public/images/stock/PLACEHOLDERS.md) */}
           <div className="absolute bottom-0 right-0 w-[58%] aspect-[4/5] rounded-[24px] overflow-hidden shadow-[0_25px_60px_-20px_rgba(10,25,47,0.35)] ring-8 ring-white">
             <img
-              src={`${process.env.PUBLIC_URL}/images/stock/clinic-modern.jpg`}
+              src={`${process.env.PUBLIC_URL}/images/stock/clinic-modern.jpg?v=2`}
               alt="A bright, modern dental operatory"
               loading="lazy"
               className="w-full h-full object-cover"

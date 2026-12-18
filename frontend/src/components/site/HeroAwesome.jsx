@@ -1,5 +1,5 @@
 import { Star, Phone, Calendar, MapPin } from "lucide-react";
-import { clinic } from "@/lib/site-data";
+import { clinic, readersChoice2026 } from "@/lib/site-data";
 import { useReveal } from "@/hooks/useReveal";
 
 // Award medallions shown inside the hero, mirroring the badge row of the
@@ -66,6 +66,20 @@ export default function HeroAwesome() {
 
           {/* Award medallions */}
           <div data-testid="hero-awards" className="mt-10 flex items-center justify-center gap-4 md:gap-7 flex-wrap">
+            {/* Readers' Choice 2026 seal first; scrolls to the homepage section */}
+            <a
+              href={`#${readersChoice2026.sectionId}`}
+              data-testid="hero-award-readers-choice-2026"
+              aria-label="Readers' Choice Awards 2026 winner, see our awards"
+              className="w-16 h-16 md:w-24 md:h-24 rounded-full bg-white shadow-[0_12px_30px_-10px_rgba(2,8,23,0.6)] flex items-center justify-center overflow-hidden hover:-translate-y-0.5 transition-transform"
+            >
+              <img
+                src={`${process.env.PUBLIC_URL}${readersChoice2026.seal}`}
+                alt={readersChoice2026.sealAlt}
+                loading="eager"
+                className="w-[82%] h-[82%] object-contain"
+              />
+            </a>
             {heroAwards.map((a) => (
               <div key={a.src} className="w-16 h-16 md:w-24 md:h-24 rounded-full bg-white shadow-[0_12px_30px_-10px_rgba(2,8,23,0.6)] flex items-center justify-center overflow-hidden">
                 <img

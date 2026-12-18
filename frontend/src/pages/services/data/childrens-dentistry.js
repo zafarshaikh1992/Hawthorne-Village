@@ -32,7 +32,7 @@ const config = {
       { k: "1 yr", v: "Recommended first visit" },
       { k: "10+", v: "Years working with kids" },
       { k: "90%", v: "Less radiation, digital X-rays" },
-      { k: "Sat", v: "Saturday appointments" },
+      { k: "Sat", v: "2nd & 4th Saturday appointments" },
     ],
     floatBottomLeft: { icon: "Baby", label: "First visits", value: "welcome from age one" },
     floatTopRight: { icon: "Heart", title: "Comfortable & fun", sub: "short, reassuring visits" },
@@ -161,7 +161,7 @@ const config = {
       {
         icon: "CalendarCheck",
         title: "Scheduling built for families",
-        desc: "Evenings until 7 PM, Saturdays until 2 PM and a kids' corner in the waiting area, appointments without the school-day scramble.",
+        desc: "Evenings until 7 PM, the 2nd and 4th Saturday until 2 PM and a kids' corner in the waiting area, appointments without the school-day scramble.",
       },
     ],
     cta: {
@@ -224,7 +224,7 @@ const config = {
         icon: "Clock",
         name: "Hours and space for families",
         benefit:
-          "Open until 7 PM weeknights and Saturdays until 2 PM, with a kids' corner in the waiting area for siblings in tow.",
+          "Open until 7 PM weeknights and the 2nd and 4th Saturday until 2 PM, with a kids' corner in the waiting area for siblings in tow.",
       },
     ],
   },
