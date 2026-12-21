@@ -83,13 +83,10 @@ export default function ReadersChoice2026() {
             {/* Award cards */}
             <div className="mt-8 grid sm:grid-cols-2 gap-4">
               {rc.awards.map((a) => (
-                <a
+                <div
                   key={a.tier}
-                  href={a.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
                   data-testid={`readers-choice-2026-${a.tier.toLowerCase()}`}
-                  className="group flex items-start gap-4 rounded-[20px] bg-white border border-slate-200 p-5 shadow-[0_10px_30px_-18px_rgba(10,25,47,0.35)] hover:-translate-y-0.5 hover:shadow-[0_22px_45px_-20px_rgba(10,25,47,0.45)] transition-all duration-300"
+                  className="flex items-center gap-4 rounded-[20px] bg-white border border-slate-200 p-5 shadow-[0_10px_30px_-18px_rgba(10,25,47,0.35)]"
                 >
                   <span
                     className={`shrink-0 w-12 h-12 rounded-full flex items-center justify-center shadow-[inset_0_1px_2px_rgba(255,255,255,0.7),inset_0_-2px_4px_rgba(0,0,0,0.18)] ${medal[a.tier].disc}`}
@@ -106,11 +103,8 @@ export default function ReadersChoice2026() {
                     <span className="mt-0.5 block text-[13px] text-slate-500">
                       Milton · Readers&apos; Choice 2026
                     </span>
-                    <span className="mt-2.5 block text-[13.5px] font-semibold text-[#1A73E8] group-hover:underline">
-                      View official result →
-                    </span>
                   </span>
-                </a>
+                </div>
               ))}
             </div>
 

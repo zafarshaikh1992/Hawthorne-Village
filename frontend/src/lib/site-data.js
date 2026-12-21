@@ -45,12 +45,10 @@ export const readersChoice2026 = {
     {
       tier: "Platinum",
       title: "Best Denture Clinic",
-      href: "https://best-businesses.thereaderschoice.ca/o/milton/readers-choice-2026-winners/health-beauty-and-wellness/best-denture-clinic",
     },
     {
       tier: "Gold",
       title: "Best Dental Experience",
-      href: "https://best-businesses.thereaderschoice.ca/o/milton/readers-choice-2026-winners/health-beauty-and-wellness/best-dental-experience",
     },
   ],
   pastYears: ["2019", "2020", "2021", "2022"],

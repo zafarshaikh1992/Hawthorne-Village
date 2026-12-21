@@ -28,7 +28,6 @@ const config = {
     bookLabel: "Book a Consultation",
     award: {
       text: "Voted Milton's 2026 Readers' Choice Platinum winner for Best Denture Clinic.",
-      href: readersChoice2026.awards.find((a) => a.tier === "Platinum").href,
       seal: readersChoice2026.seal,
       sealAlt: readersChoice2026.sealAlt,
     },

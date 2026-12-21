@@ -235,12 +235,9 @@ function PageHero({ config }) {
 
             {/* Optional award callout (e.g. Readers' Choice on the Dentures page) */}
             {hero.award && (
-              <a
-                href={hero.award.href}
-                target="_blank"
-                rel="noopener noreferrer"
+              <div
                 data-testid={`${tid}-award`}
-                className="group mt-7 flex items-center gap-4 max-w-xl"
+                className="mt-7 flex items-center gap-4 max-w-xl"
               >
                 <span className="shrink-0 w-[72px] h-[72px] md:w-24 md:h-24 rounded-full bg-white shadow-[0_12px_30px_-10px_rgba(2,8,23,0.6)] flex items-center justify-center overflow-hidden">
                   <img
@@ -249,10 +246,10 @@ function PageHero({ config }) {
                     className="w-[82%] h-[82%] object-contain"
                   />
                 </span>
-                <span className="text-[15px] md:text-[16.5px] leading-snug font-medium text-white group-hover:underline underline-offset-4">
+                <span className="text-[15px] md:text-[16.5px] leading-snug font-medium text-white">
                   {hero.award.text}
                 </span>
-              </a>
+              </div>
             )}
 
             <div className="mt-9 flex flex-wrap items-center justify-center sm:justify-start gap-3">
